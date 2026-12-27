@@ -10,6 +10,14 @@ I’m interested in software development, quality assurance, data and reporting,
 
 ---
 
+## AI tools & automation
+
+I actively use AI tools and agents to automate repetitive workflows, accelerate software development, analyze information, prepare reports and documentation, and support problem-solving. I have hands-on experience with AI-assisted coding, debugging and testing, and with integrating the OpenAI API into a real application.
+
+- **Tools:** ChatGPT, Codex, Claude, Gemini, GitHub Copilot and Cursor.
+- **Practical approach:** break tasks into steps, automate where useful, and verify outputs against requirements, tests or reliable sources.
+- **Continuous learning:** follow advances in generative AI, coding agents and automation tools, and experiment with practical applications across software, IT and business workflows.
+
 ## What I work on
 
 | Area | Skills and tools |
@@ -18,7 +26,7 @@ I’m interested in software development, quality assurance, data and reporting,
 | **QA and troubleshooting** | Postman, API and regression testing, JUnit, debugging, issue investigation |
 | **Data & business systems** | SQL, PostgreSQL, MySQL, MongoDB, Excel, reporting, ERP workflows |
 | **IT & application support** | Git, Docker, Windows, Linux fundamentals, software troubleshooting, documentation |
-| **AI & productivity** | OpenAI API integration, AI-assisted coding, testing, research and documentation; ChatGPT, Claude, Gemini, GitHub Copilot, Cursor |
+| **AI & automation** | AI agents, workflow automation, AI-assisted development and QA, OpenAI API integration, research and reporting |
 
 ## Featured projects
 
